@@ -10,6 +10,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: CONTENT_UPDATED,
       changeFrequency: 'monthly',
       priority: 1
+    },
+    {
+      url: 'https://lakhanmandloi.in/privacy',
+      lastModified: '2026-12-08',
+      changeFrequency: 'yearly',
+      priority: 0.1
     }
   ];
 }
